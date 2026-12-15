@@ -153,3 +153,11 @@ These projects form the backbone of shadcn/studio, allowing us to build a powerf
 - [Freebies](https://themeselection.com/item/category/freebies/)
 - [Free Admin Templates](https://themeselection.com/item/category/free-admin-templates/)
 - [Bootstrap 5 CheatSheet](https://bootstrap-cheatsheet.themeselection.com/)
+
+
+## Deployment
+This software is designed for local self-hosting.
+No official managed cloud service is offered.
+You are responsible for your own infrastructure security.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
