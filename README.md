@@ -180,3 +180,18 @@ shadcn-studio supports multiple languages via `messages_*.properties` resource b
 2. Translate all ~400 keys
 3. Open a PR with `i18n: zh` in title
 4. A native speaker reviews before merge
+
+
+## Acknowledgements
+
+This project would not exist without the help of many people:
+
+- All contributors who submitted PRs and issues ❤️
+- [Spring Boot](https://spring.io/projects/spring-boot) — for the framework
+- [Flyway](https://flywaydb.org/) — for database migrations
+- The open source community — for inspiration
+
+### Top Contributors
+[![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/ClaireWolfele/shadcn-studio/graphs/contributors)
+
+Thanks also to our [sponsors and backers](#sponsors)! 💜
